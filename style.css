@@ -1,6 +1,5 @@
-/* --- VARIABLES GLOBALES --- */
 :root {
-    --couleur-fond-tableau: #1a237e;      /* Bleu Roi */
+    --couleur-fond-tableau: #1a237e;
     --couleur-texte-blanc: #ffffff;
     --couleur-jaune-surligneur: #ffeb3b; 
     --couleur-orange-feutre: #ff5722; 
@@ -8,12 +7,10 @@
     --couleur-fond-papier: #f5f5f5;
     --police-ecriture-manuscrite: 'Permanent Marker', cursive;
     --police-ecriture-standard: 'Roboto', sans-serif;
-    /* Couleur GitHub Noir */
     --couleur-github-noir: #24292e;
     --couleur-github-survol: #333333;
 }
 
-/* --- RÉINITIALISATION --- */
 * { margin: 0; padding: 0; box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 
@@ -22,14 +19,12 @@ body {
     color: var(--couleur-texte-blanc);
     font-family: var(--police-ecriture-standard);
     overflow-x: hidden;
-    /* Motif quadrillage */
     background-image: 
         linear-gradient(var(--couleur-ligne-craie) 1px, transparent 1px),
         linear-gradient(90deg, var(--couleur-ligne-craie) 1px, transparent 1px);
     background-size: 50px 50px;
 }
 
-/* --- TITRES --- */
 .titre-section-manuscrit {
     font-family: var(--police-ecriture-manuscrite); 
     color: var(--couleur-jaune-surligneur); 
@@ -39,7 +34,6 @@ body {
     transform: rotate(-2deg);
 }
 
-/* --- BARRE DE NAVIGATION --- */
 .barre-navigation-principale {
     display: flex; justify-content: space-between; align-items: center;
     padding: 1rem 5%; background: rgba(0,0,0,0.3); backdrop-filter: blur(5px);
@@ -55,7 +49,6 @@ body {
 }
 .liste-liens-navigation a:hover { color: var(--couleur-jaune-surligneur); text-decoration: underline; }
 
-/* --- CONTRÔLES (LANGUE & THÈME) --- */
 .zone-boutons-controle { display: flex; gap: 10px; }
 .conteneur-selecteur-langue { position: relative; }
 
@@ -74,7 +67,6 @@ body {
 .menu-deroulant-langue span:hover { background: var(--couleur-orange-feutre); color: white; }
 .conteneur-selecteur-langue:hover .menu-deroulant-langue { display: block; }
 
-/* --- SECTION ACCUEIL --- */
 .section-banniere-principale {
     min-height: 90vh; display: flex; align-items: center; justify-content: center;
     position: relative; text-align: center; padding: 0 10%;
@@ -98,7 +90,6 @@ h1 { font-size: 4rem; text-transform: uppercase; font-weight: 900; line-height: 
 .bouton-style:hover { transform: scale(1.05); }
 .marque-tactique { position: absolute; font-family: var(--police-ecriture-manuscrite); font-size: 4rem; opacity: 0.3; }
 
-/* --- SECTION PARCOURS (TIMELINE) --- */
 .conteneur-frise-chronologique { position: relative; max-width: 800px; margin: 0 auto; }
 .conteneur-frise-chronologique::after {
     content: ''; position: absolute; width: 4px; background-color: var(--couleur-texte-blanc);
@@ -123,7 +114,6 @@ h1 { font-size: 4rem; text-transform: uppercase; font-weight: 900; line-height: 
 .boite-contenu-frise:hover { border-color: var(--couleur-orange-feutre); background: rgba(255,255,255,0.2); }
 .boite-contenu-frise h3 { font-family: var(--police-ecriture-manuscrite); color: var(--couleur-jaune-surligneur); margin-bottom: 5px; }
 
-/* --- SECTION COMPÉTENCES --- */
 .section-standard { padding: 5rem 10%; }
 .grille-cartes-competences { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
 .carte-competence { 
@@ -143,7 +133,6 @@ h1 { font-size: 4rem; text-transform: uppercase; font-weight: 900; line-height: 
     border-style: solid; transform: translateY(-3px); 
 }
 
-/* --- SECTION PROJETS --- */
 .grille-cartes-projets { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
 .carte-projet-tactique {
     border: 2px dashed var(--couleur-ligne-craie); padding: 2rem; border-radius: 15px;
@@ -164,7 +153,6 @@ h1 { font-size: 4rem; text-transform: uppercase; font-weight: 900; line-height: 
     font-size: 0.7rem; font-weight: bold; padding: 5px 30px; transform: rotate(45deg);
 }
 
-/* --- SECTION CONTACT --- */
 .feuille-papier-contact {
     background: var(--couleur-fond-papier); color: #222; max-width: 600px; margin: 0 auto;
     padding: 3rem; transform: rotate(1deg); box-shadow: 10px 10px 0 rgba(0,0,0,0.2); text-align: center;
@@ -182,7 +170,6 @@ h1 { font-size: 4rem; text-transform: uppercase; font-weight: 900; line-height: 
 .lien-contact-externe { color: #333; text-decoration: none; font-weight: bold; font-size: 1.2rem; }
 .lien-contact-externe:hover { color: var(--couleur-fond-tableau); }
 
-/* --- PIED DE PAGE --- */
 footer {
     text-align: center; padding: 3rem 1rem; background: rgba(0, 0, 0, 0.2); 
     border-top: 2px dashed var(--couleur-ligne-craie); margin-top: 4rem;
@@ -194,7 +181,6 @@ footer {
 .separateur-vertical { color: var(--couleur-orange-feutre); margin: 0 10px; font-weight: bold; }
 .credits-techniques { font-size: 0.8rem; opacity: 0.6; font-style: italic; }
 
-/* --- MODALE --- */
 .ecran-sombre-modale { 
     display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; 
     background: rgba(0,0,0,0.8); z-index: 2000; justify-content: center; align-items: center; 
@@ -210,7 +196,6 @@ footer {
 .technologies-projet-modale { font-weight: bold; color: #555; margin-bottom: 1rem; text-transform: uppercase; }
 .description-projet-modale { line-height: 1.6; margin-bottom: 2rem; font-family: var(--police-ecriture-manuscrite); font-size: 1.2rem; }
 
-/* Nouveau Style Bouton GitHub (Noir) */
 .bouton-voir-github { 
     display: inline-flex; align-items: center; gap: 10px; 
     background: var(--couleur-github-noir); color: white; 
@@ -218,7 +203,6 @@ footer {
 }
 .bouton-voir-github:hover { background: var(--couleur-github-survol); }
 
-/* --- MOBILE --- */
 @media (max-width: 768px) {
     .liste-liens-navigation { display: none; } .bouton-menu-mobile { display: block; cursor: pointer; }
     .bouton-menu-mobile div { width: 30px; height: 3px; background: white; margin: 5px; }
