@@ -1,4 +1,3 @@
-/* --- DICTIONNAIRE DE TRADUCTION COMPLET --- */
 const dictionnaireTraductions = {
     fr: {
         nav_accueil: "Vestiaire", nav_competences: "Atouts", nav_parcours: "Carrière", nav_projets: "Tactiques", nav_contact: "Recrutement",
@@ -53,10 +52,8 @@ const dictionnaireTraductions = {
     }
 };
 
-/* --- FONCTION : CHANGER LA LANGUE --- */
 function changerLaLangueDuSite(langue) {
     document.getElementById('bouton-langue').innerHTML = langue.toUpperCase() + ' <i class="fas fa-caret-down"></i>';
-    
     const elementsTraductibles = document.querySelectorAll('[data-traduction]');
     elementsTraductibles.forEach(element => {
         const cle = element.getAttribute('data-traduction');
@@ -66,41 +63,32 @@ function changerLaLangueDuSite(langue) {
     });
 }
 
-/* --- GESTION DE LA MODALE PROJET --- */
 function ouvrirFenetreProjet(id) {
     const fenetreModale = document.getElementById('ecran-sombre-modale');
-    
-    // Récupération des informations cachées (Variables Github)
     const titre = document.getElementById(`info-projet-${id}-titre`).value;
     const description = document.getElementById(`info-projet-${id}-description`).value;
     const technologies = document.getElementById(`info-projet-${id}-technologies`).value;
     const lienGithub = document.getElementById(`info-projet-${id}-lien-github`).value;
 
-    // Remplissage de la fenêtre
     document.getElementById('titre-projet-modale').innerText = titre;
     document.getElementById('description-projet-modale').innerText = description;
     document.getElementById('technologies-projet-modale').innerText = technologies;
     document.getElementById('lien-github-modale').href = lienGithub;
 
-    // Affichage
     fenetreModale.style.display = 'flex';
-    document.body.style.overflow = 'hidden'; // Empêche le défilement de l'arrière-plan
+    document.body.style.overflow = 'hidden';
 }
 
 function fermerFenetreProjet() {
     document.getElementById('ecran-sombre-modale').style.display = 'none';
-    document.body.style.overflow = 'auto'; // Réactive le défilement
+    document.body.style.overflow = 'auto';
 }
 
-// Fermeture en cliquant à l'extérieur de la fenêtre
 document.getElementById('ecran-sombre-modale').addEventListener('click', function(e) {
     if (e.target === this) {
         fermerFenetreProjet();
     }
 });
-
-/* --- LE RESTE (MACHINE À ÉCRIRE, SCROLL...) EST IDENTIQUE --- */
-/* (Je le remets pour que le fichier soit complet) */
 
 const boutonMenuMobile = document.querySelector('.bouton-menu-mobile');
 const listeLiensNavigation = document.querySelector('.liste-liens-navigation');
