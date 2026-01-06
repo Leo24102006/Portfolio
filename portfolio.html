@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Léo Monsterleet | Portfolio</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="curseur-principal"></div>
+    <div class="curseur-secondaire-point"></div>
+
+    <nav class="barre-navigation-principale">
+        <div class="logo-site">LEO <span>MONSTERLEET</span></div>
+        
+        <ul class="liste-liens-navigation">
+            <li><a href="#section-accueil" data-traduction="menu_accueil">Vestiaire</a></li>
+            <li><a href="#section-competences" data-traduction="menu_competences">Atouts</a></li>
+            <li><a href="#section-parcours" data-traduction="menu_parcours">Carrière</a></li>
+            <li><a href="#section-projets" data-traduction="menu_projets">Tactiques</a></li>
+            <li><a href="#section-contact" data-traduction="menu_contact">Recrutement</a></li>
+        </ul>
+
+        <div class="zone-boutons-controle">
+            <div class="conteneur-selecteur-langue">
+                <button class="bouton-controle-nav" id="bouton-changer-langue">FR <i class="fas fa-caret-down"></i></button>
+                <div class="menu-deroulant-langue">
+                    <span onclick="changerLaLangueDuSite('fr')">FR - Français</span>
+                    <span onclick="changerLaLangueDuSite('en')">EN - English</span>
+                    <span onclick="changerLaLangueDuSite('es')">ES - Español</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="bouton-menu-mobile">
+            <div class="barre-burger-1"></div>
+            <div class="barre-burger-2"></div>
+            <div class="barre-burger-3"></div>
+        </div>
+    </nav>
+
+    <section id="section-accueil" class="section-banniere-principale">
+        <div class="marque-tactique symbole-x" style="top: 20%; left: 10%;">X</div>
+        <div class="marque-tactique symbole-rond" style="top: 60%; right: 15%;">O</div>
+        
+        <div class="boite-contenu-central">
+            <p class="sous-titre-style-manuscrit" data-traduction="accueil_sous_titre">Plan de jeu :</p>
+            <h1 data-traduction="accueil_titre_principal"><span class="texte-surligne">DÉVELOPPEUR</span></h1>
+            <p class="paragraphe-introduction" data-traduction="accueil_description">
+                Actuellement en 2ème année de <strong>BUT Informatique</strong>.
+                <br>Discipline du <strong>Judo</strong>. Précision des <strong>Fléchettes</strong>. Esprit d'équipe du <strong>Football</strong>.
+            </p>
+            <div class="groupe-boutons-action">
+                <a href="#section-projets" class="bouton-style bouton-style-plein" data-traduction="bouton_voir_projets">Voir les Stratégies</a>
+                <a href="#section-contact" class="bouton-style bouton-style-pointille" data-traduction="bouton_me_contacter">Me Recruter</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="section-competences" class="section-standard">
+        <h2 class="titre-section-manuscrit" data-traduction="titre_section_competences">Inventaire Technique</h2>
+        <div class="grille-cartes-competences">
+            
+            <div class="carte-competence">
+                <h3 data-traduction="competence_titre_web"><i class="fas fa-globe"></i> Web & Scripting</h3>
+                <div class="conteneur-etiquettes">
+                    <span class="etiquette-technologie">HTML / CSS</span>
+                    <span class="etiquette-technologie">PHP</span>
+                    <span class="etiquette-technologie">Python / Flask</span>
+                    <span class="etiquette-technologie">JavaScript</span>
+                    <span class="etiquette-technologie">Bash</span>
+                </div>
+            </div>
+
+            <div class="carte-competence">
+                <h3 data-traduction="competence_titre_logiciel"><i class="fas fa-desktop"></i> Logiciel & Objet</h3>
+                <div class="conteneur-etiquettes">
+                    <span class="etiquette-technologie">Java</span>
+                    <span class="etiquette-technologie">Java FX</span>
+                    <span class="etiquette-technologie">Algorithmique</span>
+                    <span class="etiquette-technologie">POO</span>
+                </div>
+            </div>
+
+            <div class="carte-competence">
+                <h3 data-traduction="competence_titre_donnees"><i class="fas fa-database"></i> Données & Outils</h3>
+                <div class="conteneur-etiquettes">
+                    <span class="etiquette-technologie">SQL</span>
+                    <span class="etiquette-technologie">PostgreSQL</span>
+                    <span class="etiquette-technologie">Git / GitHub</span>
+                    <span class="etiquette-technologie">UML</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="section-parcours" class="section-standard">
+        <h2 class="titre-section-manuscrit" data-traduction="titre_section_parcours">Historique des Saisons</h2>
+        <div class="conteneur-frise-chronologique">
+            
+            <div class="element-frise position-gauche">
+                <div class="bulle-date">2025 - 2026</div>
+                <div class="boite-contenu-frise">
+                    <h3 data-traduction="parcours_1_titre">BUT Informatique (2ème Année)</h3>
+                    <p data-traduction="parcours_1_desc">Spécialisation développement. Java avancé et Agile.</p>
+                </div>
+            </div>
+
+            <div class="element-frise position-droite">
+                <div class="bulle-date">2024 - 2025</div>
+                <div class="boite-contenu-frise">
+                    <h3 data-traduction="parcours_2_titre">BUT Informatique (1ère Année)</h3>
+                    <p data-traduction="parcours_2_desc">Apprentissage des fondamentaux : Algo, Java, HTML, Bases de données.</p>
+                </div>
+            </div>
+
+            <div class="element-frise position-gauche">
+                <div class="bulle-date">2024</div>
+                <div class="boite-contenu-frise">
+                    <h3 data-traduction="parcours_3_titre">Obtention du Baccalauréat</h3>
+                    <p data-traduction="parcours_3_desc">Diplôme obtenu avec mention.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="section-projets" class="section-standard">
+        <h2 class="titre-section-manuscrit" data-traduction="titre_section_projets">Mes Tactiques (Projets)</h2>
+        <div class="grille-cartes-projets">
+            
+            <div class="carte-projet-tactique" onclick="ouvrirFenetreProjet(1)">
+                <div class="icone-illustrative-projet"><i class="fas fa-ghost"></i></div>
+                <h3 data-traduction="projet_1_titre">Pacman</h3>
+                <p class="texte-indice-clic" data-traduction="indice_clic_projet">Cliquez pour analyser <i class="fas fa-search"></i></p>
+                
+                <input type="hidden" id="info-projet-1-titre" value="Pacman Legacy">
+                <input type="hidden" id="info-projet-1-description" value="Recréation complète du jeu d'arcade. Gestion des collisions et IA des fantômes.">
+                <input type="hidden" id="info-projet-1-technologies" value="Java">
+                <input type="hidden" id="info-projet-1-lien-github" value="https://github.com/Leo24102006/Pacman">
+            </div>
+
+            <div class="carte-projet-tactique" onclick="ouvrirFenetreProjet(2)">
+                <div class="icone-illustrative-projet"><i class="fas fa-music"></i></div>
+                <h3 data-traduction="projet_2_titre">Music Platform</h3>
+                <p class="texte-indice-clic" data-traduction="indice_clic_projet">Cliquez pour analyser <i class="fas fa-search"></i></p>
+                
+                <input type="hidden" id="info-projet-2-titre" value="Music Platform">
+                <input type="hidden" id="info-projet-2-description" value="Site de streaming audio.">
+                <input type="hidden" id="info-projet-2-technologies" value="PHP">
+                <input type="hidden" id="info-projet-2-lien-github" value="https://github.com/Leo24102006/Music-platform">
+            </div>
+
+            <div class="carte-projet-tactique" onclick="ouvrirFenetreProjet(3)">
+                <div class="icone-illustrative-projet"><i class="fas fa-sliders-h"></i></div>
+                <h3 data-traduction="projet_3_titre">Music Synthesizer</h3>
+                <p class="texte-indice-clic" data-traduction="indice_clic_projet">Cliquez pour analyser <i class="fas fa-search"></i></p>
+                
+                <input type="hidden" id="info-projet-3-titre" value="Music Synthesizer">
+                <input type="hidden" id="info-projet-3-description" value="Application de lecture de partitions avec instruments virtuels.">
+                <input type="hidden" id="info-projet-3-technologies" value="Java">
+                <input type="hidden" id="info-projet-3-lien-github" value="https://github.com/Leo24102006/Music-synthesizer">
+            </div>
+
+            <div class="carte-projet-tactique" onclick="ouvrirFenetreProjet(4)">
+                <div class="icone-illustrative-projet"><i class="fas fa-compact-disc"></i></div>
+                <h3 data-traduction="projet_4_titre">Projet Marathon (Ska)</h3>
+                <p class="texte-indice-clic" data-traduction="indice_clic_projet">Cliquez pour analyser <i class="fas fa-search"></i></p>
+                
+                <input type="hidden" id="info-projet-4-titre" value="Blog Marathon Ska">
+                <input type="hidden" id="info-projet-4-description" value="Site éditorial sur l'histoire du Ska.">
+                <input type="hidden" id="info-projet-4-technologies" value="PHP">
+                <input type="hidden" id="info-projet-4-lien-github" value="https://github.com/Leo24102006/Marathon-web">
+            </div>
+
+            <div class="carte-projet-tactique" onclick="ouvrirFenetreProjet(5)">
+                <div class="icone-illustrative-projet"><i class="fas fa-cocktail"></i></div>
+                <h3 data-traduction="projet_5_titre">Quiz Cocktail</h3>
+                <p class="texte-indice-clic" data-traduction="indice_clic_projet">Cliquez pour analyser <i class="fas fa-search"></i></p>
+                
+                <input type="hidden" id="info-projet-5-titre" value="Master du Cocktail">
+                <input type="hidden" id="info-projet-5-description" value="Quiz interactif pour tester ses connaissances en mixologie.">
+                <input type="hidden" id="info-projet-5-technologies" value="Flask • HTML/CSS">
+                <input type="hidden" id="info-projet-5-lien-github" value="https://github.com/Leo24102006/Quiz-cocktail">
+            </div>
+
+            <div class="carte-projet-tactique statut-en-cours" onclick="ouvrirFenetreProjet(6)">
+                <div class="badge-statut-en-cours" data-traduction="badge_statut_en_cours">EN COURS</div>
+                <div class="icone-illustrative-projet"><i class="fas fa-film"></i></div>
+                <h3 data-traduction="projet_6_titre">CinéHub</h3>
+                <p class="texte-indice-clic" data-traduction="indice_clic_projet">Cliquez pour analyser <i class="fas fa-search"></i></p>
+                
+                <input type="hidden" id="info-projet-6-titre" value="CinéHub (Avis Films)">
+                <input type="hidden" id="info-projet-6-description" value="Plateforme communautaire d'avis sur les films.">
+                <input type="hidden" id="info-projet-6-technologies" value="PHP">
+                <input type="hidden" id="info-projet-6-lien-github" value="https://github.com/Leo24102006/CineHub">
+            </div>
+
+            <div class="carte-projet-tactique statut-en-cours" onclick="ouvrirFenetreProjet(7)">
+                <div class="badge-statut-en-cours" data-traduction="badge_statut_en_cours">EN COURS</div>
+                <div class="icone-illustrative-projet"><i class="fas fa-gamepad"></i></div>
+                <h3 data-traduction="projet_7_titre">Code Game Jam</h3>
+                <p class="texte-indice-clic" data-traduction="indice_clic_projet">Cliquez pour analyser <i class="fas fa-search"></i></p>
+                
+                <input type="hidden" id="info-projet-7-titre" value="Projet Game Jam">
+                <input type="hidden" id="info-projet-7-description" value="Participation à une compétition de création de jeu vidéo.">
+            </div>
+
+        </div>
+    </section>
+
+    <section id="section-contact" class="section-standard">
+        <div class="feuille-papier-contact">
+            <h2 class="titre-section-manuscrit" style="color:#222" data-traduction="titre_section_contact">Zone de Transfert</h2>
+            <p data-traduction="sous_titre_contact">Prêt pour un stage ou une alternance ?</p>
+            
+            <div class="zone-telechargement-cv">
+                <a href="cv-fr.pdf" class="bouton-telecharger-cv bouton-cv-francais" download>
+                    <i class="fas fa-file-pdf"></i> <span data-traduction="texte_bouton_cv_fr">CV Français</span>
+                </a>
+                <a href="cv-en.pdf" class="bouton-telecharger-cv bouton-cv-anglais" download>
+                    <i class="fas fa-globe"></i> <span data-traduction="texte_bouton_cv_en">English Resume</span>
+                </a>
+            </div>
+
+            <div class="zone-liens-contact">
+                <a class="lien-contact-externe">
+                    <i class="fas fa-envelope"></i> leo.monsterleet@gmail.com
+                </a>
+                <a href="https://www.linkedin.com/in/léo-monsterleet-091867386" target="_blank" class="lien-contact-externe">
+                    <i class="fab fa-linkedin"></i> LinkedIn
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer id="pied-de-page-principal">
+        <p>
+            &copy; <span id="affichage-annee">2026</span> 
+            <span class="nom-auteur">LEO MONSTERLEET</span>. 
+            <span class="separateur-vertical">|</span> 
+            <span data-traduction="texte_pied_page_droits">Tous droits réservés.</span>
+        </p>
+    </footer>
+
+    <div id="ecran-sombre-modale" class="ecran-sombre-modale">
+        <div class="conteneur-presse-papiers">
+            <span class="bouton-fermer-modale" onclick="fermerFenetreProjet()">&times;</span>
+            <h2 id="titre-projet-modale">Titre du Projet</h2>
+            <div class="ligne-separation-modale"></div>
+            <p class="technologies-projet-modale" id="technologies-projet-modale">TECH</p>
+            <p class="description-projet-modale" id="description-projet-modale">Description...</p>
+            
+            <a href="#" id="lien-github-modale" target="_blank" class="bouton-voir-github">
+                <i class="fab fa-github"></i> <span data-traduction="texte_bouton_github">Voir le code GitHub</span>
+            </a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
