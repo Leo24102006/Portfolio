@@ -29,9 +29,9 @@
             <div class="conteneur-selecteur-langue">
                 <button class="bouton-controle-nav" id="bouton-changer-langue">FR <i class="fas fa-caret-down"></i></button>
                 <div class="menu-deroulant-langue">
-                    <span onclick="changerLaLangueDuSite('fr')">FR - Français</span>
-                    <span onclick="changerLaLangueDuSite('en')">EN - English</span>
-                    <span onclick="changerLaLangueDuSite('es')">ES - Español</span>
+                    <button class="choix-langue" onclick="changerLaLangueDuSite('fr')">FR - Français</button>
+                    <button class="choix-langue" onclick="changerLaLangueDuSite('en')">EN - English</button>
+                    <button class="choix-langue" onclick="changerLaLangueDuSite('es')">ES - Español</button>
                 </div>
             </div>
         </div>
@@ -137,8 +137,8 @@
             <div class="carte-projet-tactique" onclick="ouvrirFenetreProjet(1)">
                 <div class="icone-illustrative-projet"><i class="fas fa-ghost"></i></div>
                 <h3 data-traduction="projet_1_titre">Pacman</h3>
+                <div class="technologies-visibles">Java</div>
                 <p class="texte-indice-clic" data-traduction="indice_clic_projet">Cliquez pour analyser <i class="fas fa-search"></i></p>
-                
                 <input type="hidden" id="info-projet-1-titre" value="Pacman Legacy">
                 <input type="hidden" id="info-projet-1-description" value="Recréation complète du jeu d'arcade. Gestion des collisions et IA des fantômes.">
                 <input type="hidden" id="info-projet-1-technologies" value="Java">
@@ -148,8 +148,8 @@
             <div class="carte-projet-tactique" onclick="ouvrirFenetreProjet(2)">
                 <div class="icone-illustrative-projet"><i class="fas fa-music"></i></div>
                 <h3 data-traduction="projet_2_titre">Music Platform</h3>
+                <div class="technologies-visibles">PHP</div>
                 <p class="texte-indice-clic" data-traduction="indice_clic_projet">Cliquez pour analyser <i class="fas fa-search"></i></p>
-                
                 <input type="hidden" id="info-projet-2-titre" value="Music Platform">
                 <input type="hidden" id="info-projet-2-description" value="Site de streaming audio.">
                 <input type="hidden" id="info-projet-2-technologies" value="PHP">
@@ -159,8 +159,8 @@
             <div class="carte-projet-tactique" onclick="ouvrirFenetreProjet(3)">
                 <div class="icone-illustrative-projet"><i class="fas fa-sliders-h"></i></div>
                 <h3 data-traduction="projet_3_titre">Music Synthesizer</h3>
+                <div class="technologies-visibles">Java</div>
                 <p class="texte-indice-clic" data-traduction="indice_clic_projet">Cliquez pour analyser <i class="fas fa-search"></i></p>
-                
                 <input type="hidden" id="info-projet-3-titre" value="Music Synthesizer">
                 <input type="hidden" id="info-projet-3-description" value="Application de lecture de partitions avec instruments virtuels.">
                 <input type="hidden" id="info-projet-3-technologies" value="Java">
@@ -170,8 +170,8 @@
             <div class="carte-projet-tactique" onclick="ouvrirFenetreProjet(4)">
                 <div class="icone-illustrative-projet"><i class="fas fa-compact-disc"></i></div>
                 <h3 data-traduction="projet_4_titre">Projet Marathon (Ska)</h3>
+                <div class="technologies-visibles">PHP</div>
                 <p class="texte-indice-clic" data-traduction="indice_clic_projet">Cliquez pour analyser <i class="fas fa-search"></i></p>
-                
                 <input type="hidden" id="info-projet-4-titre" value="Blog Marathon Ska">
                 <input type="hidden" id="info-projet-4-description" value="Site éditorial sur l'histoire du Ska.">
                 <input type="hidden" id="info-projet-4-technologies" value="PHP">
@@ -181,8 +181,8 @@
             <div class="carte-projet-tactique" onclick="ouvrirFenetreProjet(5)">
                 <div class="icone-illustrative-projet"><i class="fas fa-cocktail"></i></div>
                 <h3 data-traduction="projet_5_titre">Quiz Cocktail</h3>
+                <div class="technologies-visibles">Flask • HTML/CSS</div>
                 <p class="texte-indice-clic" data-traduction="indice_clic_projet">Cliquez pour analyser <i class="fas fa-search"></i></p>
-                
                 <input type="hidden" id="info-projet-5-titre" value="Master du Cocktail">
                 <input type="hidden" id="info-projet-5-description" value="Quiz interactif pour tester ses connaissances en mixologie.">
                 <input type="hidden" id="info-projet-5-technologies" value="Flask • HTML/CSS">
@@ -190,11 +190,11 @@
             </div>
 
             <div class="carte-projet-tactique statut-en-cours" onclick="ouvrirFenetreProjet(6)">
-                <div class="badge-statut-en-cours" data-traduction="badge_statut_en_cours">EN COURS</div>
+                <div class="badge-statut-en-cours" data-traduction="badge_en_cours">EN COURS</div>
                 <div class="icone-illustrative-projet"><i class="fas fa-film"></i></div>
-                <h3 data-traduction="projet_6_titre">CinéHub</h3>
+                <h3 data-traduction="proj_6_titre">CinéHub</h3>
+                <div class="technologies-visibles">PHP</div>
                 <p class="texte-indice-clic" data-traduction="indice_clic_projet">Cliquez pour analyser <i class="fas fa-search"></i></p>
-                
                 <input type="hidden" id="info-projet-6-titre" value="CinéHub (Avis Films)">
                 <input type="hidden" id="info-projet-6-description" value="Plateforme communautaire d'avis sur les films.">
                 <input type="hidden" id="info-projet-6-technologies" value="PHP">
@@ -202,14 +202,14 @@
             </div>
 
             <div class="carte-projet-tactique statut-en-cours" onclick="ouvrirFenetreProjet(7)">
-                <div class="badge-statut-en-cours" data-traduction="badge_statut_en_cours">EN COURS</div>
+                <div class="badge-statut-en-cours" data-traduction="badge_en_cours">EN COURS</div>
                 <div class="icone-illustrative-projet"><i class="fas fa-gamepad"></i></div>
                 <h3 data-traduction="projet_7_titre">Code Game Jam</h3>
+                <div class="technologies-visibles">Godot</div>
                 <p class="texte-indice-clic" data-traduction="indice_clic_projet">Cliquez pour analyser <i class="fas fa-search"></i></p>
-                
                 <input type="hidden" id="info-projet-7-titre" value="Projet Game Jam">
                 <input type="hidden" id="info-projet-7-description" value="Participation à un hackathon de création de jeu vidéo.">
-                <input type="hidden" id="info-projet-7-technologies" value="Java / Python">
+                <input type="hidden" id="info-projet-7-technologies" value="Godot">
                 <input type="hidden" id="info-projet-7-lien-github" value="https://github.com/tonpseudo/gamejam">
             </div>
 
@@ -231,7 +231,7 @@
             </div>
 
             <div class="zone-liens-contact">
-                <a class="lien-contact-externe">
+                <a href="mailto:leo.monsterleet@gmail.com" class="lien-contact-externe">
                     <i class="fas fa-envelope"></i> leo.monsterleet@gmail.com
                 </a>
                 <a href="https://www.linkedin.com/in/léo-monsterleet-091867386" target="_blank" class="lien-contact-externe">
